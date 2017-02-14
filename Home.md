@@ -1,6 +1,3 @@
-# How to Use This Repository
-# Grading Policy
-# Attendance Policy
 # Full-Time Cohort Schedule
 ### Week 1
 ### Week 2
@@ -12,6 +9,8 @@
 ### Week 8
 ### Week 9
 ### Weeks 10-12
+
+***
 
 # Part-Time Cohort Schedule
 ### Week 1
@@ -31,3 +30,8 @@
 ### Week 15
 ### Week 16
 ### Week 17-20
+
+***
+
+## Grading Policy
+## Attendance Policy
